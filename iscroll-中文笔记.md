@@ -6,9 +6,9 @@
    4. scroll 的 wrapper 要设置为 position:relative || absolute
 
 * ### iScroll 核心
-   iScroll 会使用很多种方法来 scroll，单纯使用的话其实不需要关心这些到底是怎么回事，iScroll已经做得很好了。
-   1. 基本上会用到 transform  transition  硬件加速……
-  选项  
+   iScroll 会使用很多种方法来 scroll，单纯使用的话其实不需要关心这些到底是怎么回事，iScroll已经做得很好了。  
+1. 基本上会用到 transform  transition  硬件加速……  
+2. 选项  
 bounce：开启bounce 会使 scroll 的元素在触碰到边界时有一个弹跳的效果。如果是低端设备，关了会更流畅。  
 click： 为了覆盖原始的scroll，iScroll不得不屏蔽掉一些原生的事件，比如 click。如果一定要用请显式的指定为 true。
         官方建议使用 tap。  
